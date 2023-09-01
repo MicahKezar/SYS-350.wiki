@@ -9,3 +9,7 @@ Within VMware ESXi, I created a new VM. The following steps were needed:
 * put on datastore2
 * 2GiB RAM
 * THIN provision the disk
+
+Now that we have that configured, we can continue with a few more configurations.
+* 2 Network Cards (1 on VM Network, 2 on 350-Internal)
+* CD Points to pfSense ISO file
