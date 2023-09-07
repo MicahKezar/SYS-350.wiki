@@ -18,7 +18,7 @@ Once the ESXi is done installing, all we need is to configure the management net
 
 We should now be able to access the VMWare ESXi host via web browser. This is our first Deliverable.
 
-Deliverable 1:
+### Deliverable 1:
 
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/c9c9e46f-843f-491b-bd57-5fc7e759a950)
 
