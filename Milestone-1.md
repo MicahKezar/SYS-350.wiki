@@ -5,6 +5,7 @@ For this Milestone, we had to install VMWare ESXi 8 on the SuperMicro Server we 
 First things first, we need to access the iKVM of our SuperMicro Server. 
 
 We need to log in using our root username, and the password that was emailed to us. (It would be very bold to document this password.)
+
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/88cab7dd-5ded-4149-81c4-212d0ff1cb2c)
 
 
