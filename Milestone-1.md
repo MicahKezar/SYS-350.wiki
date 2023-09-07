@@ -8,11 +8,7 @@ We need to log in using our cncs-sysadmin username, and the password that was em
 
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/88cab7dd-5ded-4149-81c4-212d0ff1cb2c)
 
-Once we are in, we can go to Remote Control
-![image](https://github.com/MicahKezar/SYS-350/assets/71364527/f3abbd5a-e651-4c67-976e-6e3a34e28b84)
-
-
-And then we can go to IKVM/HTML5
+Once we are in, we can go to Remote Control, and then go to IKVM/HTML5
 
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/b6792889-1683-4502-aa41-875948ea99f9)
 
