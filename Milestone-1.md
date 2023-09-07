@@ -16,6 +16,9 @@ Launch the iKVM window. Here, we can go through the steps of booting to the ESXi
 
 Once the ESXi is done installing, all we need is to configure the management network (see the Network Assignments Sheet in the lab.) 
 
+We should now be able to access the VMWare ESXi host via web browser. 
+
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/3f05f9de-7932-416f-b3ae-300f2921973a)
 
 
 ## Step 2 - Configuration of Data Stores
