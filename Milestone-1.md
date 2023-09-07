@@ -4,9 +4,13 @@ For this Milestone, we had to install VMWare ESXi 8 on the SuperMicro Server we 
 ## Step 1 - Install ESXi on your SuperMicro Server
 First things first, we need to access the iKVM of our SuperMicro Server. 
 
-We need to log in using our root username, and the password that was emailed to us. (It would be very bold to document this password.)
+We need to log in using our cncs-sysadmin username, and the password that was emailed to us. (It would be very bold to document this password.)
 
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/88cab7dd-5ded-4149-81c4-212d0ff1cb2c)
+
+Once we are in, we can go to Remote Control
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/f3abbd5a-e651-4c67-976e-6e3a34e28b84)
+
 
 
 ## Step 2 - Configuration of Data Stores
