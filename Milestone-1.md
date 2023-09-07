@@ -12,6 +12,10 @@ Once we are in, we can go to the Remote Control tab on the top of the page, and 
 
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/b6792889-1683-4502-aa41-875948ea99f9)
 
+Launch the iKVM window. Here, we can go through the steps of booting to the ESXi 8 USB Stick. Now we can install ESXi 8.
+
+Once the ESXi is done installing, all we need is to configure the management network (see the Network Assignments Sheet in the lab.) 
+
 
 
 ## Step 2 - Configuration of Data Stores
