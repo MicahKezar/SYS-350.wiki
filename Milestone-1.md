@@ -79,4 +79,4 @@ I was not able to log in to my ESXi Host, but I was able to log in to my IPMI an
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/f6a7e61f-1d86-47ce-bed0-a77a40d7a8e4)
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/d8adfde1-6991-4d60-9730-321c51a0454d)
 
-However, something managed to fix when I was in class. It just miraculously worked. I don't have any idea why I couldn't get it to work in the first place, but all that I know is that it's working now. It was probably a result of the IP conflict we had in class? But I'm unsure. 
+However, something managed to fix when I was in class. It just miraculously worked. I don't have any idea why I couldn't get it to work in the first place, but all that I know is that it's working now. It was probably a result of the IP conflict we are fighting in class. I was just terrified that I forgot my password and had to start from scratch, haha. 
