@@ -47,7 +47,23 @@ For pfSense, we need to make sure these following requirements are met:
 * ESXi6.5 Compatability (You can export it later as an OVA if you want)
 * Other FreeBSD (64-bit)
 * put this on datastore2
-* 2GiB RAM
+* 2GB RAM
 * THIN provision the disk
 * 2 Network Cards. 1 on VM Network, 2 on 350-Internal. (If 350-Internal doesn't exist, you have to create it.)
 * CD Points to pfSense ISO file
+
+For the interfaces, set WAN and LAN accordingly to your VM interfaces, and assign them the proper IP's. Make sure not to run into any IP conflicts with your fellow classmates! That was a massive problem we encountered which lead to a lot of issues, haha. 
+
+### xUbuntu
+For xUbuntu, make sure the following requirements are met:
+* 5GB RAM
+* 2 CPU cores 
+* 30GB Thin Disk
+* Put it on VM Network for Installation
+* Minimal Installation (Option in xUbuntu 20.10)
+
+Put the VM on 350-internal for the network, and set the IP, Gateway, and DNS.
+
+### Deliverable 4
+
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/9c931865-b1d0-4888-9996-c66ca84bd806)
