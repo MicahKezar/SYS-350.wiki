@@ -27,6 +27,7 @@ We should now be able to access the VMWare ESXi host via web browser. This is ou
 Now that this is done, we can add two datastores within the ESXi Host. These will be called datastore1-superX and datastore2-superX.
 On Datastore 2, create an ISO folder. Upload pfSense and xUbuntu to it.
 
+### Deliverable 2
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/d73c615c-7791-454d-b6f2-251c9ad8e50a)
 
 ## Step 3 - Creating an Internal Virtual Network
@@ -37,6 +38,8 @@ Create the Internal Switch and add an Internal Portgroup:
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/677ee7d9-2409-4c58-a060-6b815abeb683)
 
 Your vSwitch should now look something like this.
+
+### Deliverable 3
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/64f4bd80-9846-4545-8e6f-84e3111430a1)
 
 ## Step 4 - Configuring your Firewall and Management System
