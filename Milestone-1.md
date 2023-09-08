@@ -34,8 +34,9 @@ On Datastore 2, create an ISO folder. Upload pFsense and xUbuntu to it.
 Now that we have our ISO's, we can create a vSwitch. 
 Create the Internal Switch and add an Internal Portgroup:
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/c9fd4497-eaf9-4d6e-8923-e0c936836f8c)
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/677ee7d9-2409-4c58-a060-6b815abeb683)
 
-Your vSwitch should look something like this.
+Your vSwitch should now look something like this.
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/64f4bd80-9846-4545-8e6f-84e3111430a1)
 
 ## Step 4 - Configuring your Firewall and Management System
