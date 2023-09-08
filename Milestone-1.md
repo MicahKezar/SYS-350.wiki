@@ -25,7 +25,7 @@ We should now be able to access the VMWare ESXi host via web browser. This is ou
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/c9c9e46f-843f-491b-bd57-5fc7e759a950)
 
 Now that this is done, we can add two datastores within the ESXi Host. These will be called datastore1-superX and datastore2-superX.
-On Datastore 2, create an ISO folder. Upload pFsense and xUbuntu to it.
+On Datastore 2, create an ISO folder. Upload pfSense and xUbuntu to it.
 
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/d73c615c-7791-454d-b6f2-251c9ad8e50a)
 
@@ -40,3 +40,14 @@ Your vSwitch should now look something like this.
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/64f4bd80-9846-4545-8e6f-84e3111430a1)
 
 ## Step 4 - Configuring your Firewall and Management System
+The final step: We get to set up the pfSense and xUbuntu ISO's we downloaded. 
+
+### pfSense
+For pfSense, we need to make sure these following requirements are met:
+* ESXi6.5 Compatability (You can export it later as an OVA if you want)
+* Other FreeBSD (64-bit)
+* put this on datastore2
+* 2GiB RAM
+* THIN provision the disk
+* 2 Network Cards. 1 on VM Network, 2 on 350-Internal. (If 350-Internal doesn't exist, you have to create it.)
+* CD Points to pfSense ISO file
