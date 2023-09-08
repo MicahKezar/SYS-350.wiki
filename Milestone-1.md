@@ -28,6 +28,16 @@ Now that this is done, we can add two datastores within the ESXi Host.
 
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/d73c615c-7791-454d-b6f2-251c9ad8e50a)
 
+On Datastore 2, create an ISO folder. Upload pFsense and xUbuntu to it.
+
+Now that we have our ISO's, we can create a vSwitch. 
+Create the Internal Switch and add an Internal Portgroup:
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/c9fd4497-eaf9-4d6e-8923-e0c936836f8c)
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/64f4bd80-9846-4545-8e6f-84e3111430a1)
+
+
+
+
 ## Step 3 - Creating an Internal Virtual Network
 
 ## Step 4 - Configuring your Firewall and Management System
