@@ -70,3 +70,13 @@ Put the VM on 350-internal for the network, and set the IP, Gateway, and DNS.
 ### Deliverable 4
 
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/9c931865-b1d0-4888-9996-c66ca84bd806)
+
+## Reflection
+Overall, Milestone 1 was kind of a blast. Getting back into the swing of things at the start of the semester has been tough, but refreshing up on my skills feels nice. The only "issue" I encountered was with the IP conflicts that our class had to endure with. 
+
+I was not able to log in to my ESXi Host, but I was able to log in to my IPMI and my KVM. My ESXi kept saying incorrect login. My KVM showed I was pointing to the correct IP, so it was definitely the correct ESXi I was logging into. I even went ahead and changed my ESXi password within the KVM, (still using root as the username), and I still couldn't log in.
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/2902dda3-f5a5-4c46-a3a0-7df4a09b6e68)
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/f6a7e61f-1d86-47ce-bed0-a77a40d7a8e4)
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/d8adfde1-6991-4d60-9730-321c51a0454d)
+
+However, something managed to fix when I was in class. It just miraculously worked. I don't have any idea why I couldn't get it to work in the first place, but all that I know is that it's working now. It was probably a result of the IP conflict we had in class? But I'm unsure. 
