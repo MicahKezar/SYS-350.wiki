@@ -76,5 +76,13 @@ Go to Users and Groups, Groups, and edit Administrators. Add a new member. Selec
 ## Deliverable 4
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/7bcaadd5-35ec-408e-8c1e-282baab2640e)
 
+# Reflection
+This lab was definitely more tedious than others. One part that was really messing me up was how deep in the rabbit hole we went. Going from vCenter to MGMT, to vSphere, just to bring in our vCenter VM's. I mentally got lost a few times. I need to make a map demonstrating where along the Matrix I am, haha. Besides that, the installation process for everything was very easy. It just happened to be a lot of work. 
 
+The only minor issue I ran into was my super7 host font changed into some super thin gothic font that is barely readable. It made it super hard to navigate the vCenter. 
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/d5d17b38-cc2c-4b67-b64c-f2609a4caf32)
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/148fff80-c936-441a-891f-4cfc16f21fc6)
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/3e8f9ebd-f5ee-42be-b71d-081362f4c50d)
+
+I tried googling it to see if anyone else had similar issues, and the only one I could find was from someone who had Firefox. I'm using Chrome. Their solution didn't work for me, so I'm still rocking this super hard to read font with no real way to change it. Hopefully it resolves on its own. If not, I'm really hoping there's a way to fix it.
 
