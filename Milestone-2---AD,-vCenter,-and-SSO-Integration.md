@@ -42,3 +42,6 @@ powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
 `Get-Command -Module ADDSDeployment`
 
 `Install-ADDSForest -DomainName 'micah.local'`
+
+## Deliverable 2
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/4d7baf2e-dff8-4fcf-a7fc-a4a4ae86a15b)
