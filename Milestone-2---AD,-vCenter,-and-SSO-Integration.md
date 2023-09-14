@@ -56,6 +56,10 @@ After running through the installer, we can sign into our vCenter management wit
 
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/30c653b0-0609-4e4c-bae8-bd6e18bf0bf4)
 
+Once that's all done, we can go ahead and access our vSphere client. Within the client, we can create a new datacenter called "SYS-350", and add our superX as a host to it. 
+
+Lastly, make sure to add the licenses for both vCenter and superX. Once you add them, you can also assign the licenses in the assets tab.
+
 ## Deliverable 3
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/d0caa255-71bf-44ed-90df-c936e61d2e0a)
 
