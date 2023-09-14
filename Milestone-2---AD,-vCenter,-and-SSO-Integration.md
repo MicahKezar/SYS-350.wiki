@@ -47,7 +47,13 @@ powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/4d7baf2e-dff8-4fcf-a7fc-a4a4ae86a15b)
 
 # Step 3: VSphere installation 
+Before we get started, set up DNS records for vCenter & ESXi. 
+
+Now, on MGMT, mount the VCSA ISO to our CD/ROM. Now we can run through the vSphere installer.
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/f3a23e0e-6c25-4187-8dc9-81364e8c976d)
+
+After running through the installer, we can sign into our vCenter management with our administrator account. We need to update our vCenter to make sure it's newer or the same version as our ESXi host. 
+
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/30c653b0-0609-4e4c-bae8-bd6e18bf0bf4)
 
 ## Deliverable 3
