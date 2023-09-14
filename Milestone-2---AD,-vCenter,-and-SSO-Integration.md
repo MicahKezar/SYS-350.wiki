@@ -17,7 +17,8 @@ Use wget to download the Windows Server 2019 and VCSA Server. (http://192.168.7.
 * Set timezone to Eastern Standard Time
 
 A beautiful script to set up SSH and Sysprep:
-`Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+```
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
 Start-Service sshd
 # a good time to complete via remote ssh
 Set-Service -Name sshd -StartupType 'Automatic'
@@ -31,4 +32,5 @@ Write-Host "Pull down unattend.xml and then sysprep the box"
 wget https://raw.githubusercontent.com/gmcyber/480share/master/unattend.xml -Outfile C:\Unattend.xml
 C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml
 Write-Host "Set Power to High Performance"
-powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c`
+powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
+```
