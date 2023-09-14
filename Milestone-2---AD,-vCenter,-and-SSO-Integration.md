@@ -43,6 +43,8 @@ powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
 
 `Install-ADDSForest -DomainName 'micah.local'`
 
+Within the DNS GUI under yourname.local, you can create your A records. When creating A records, you can also check the box creating the associated PTR records.
+
 ## Deliverable 2
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/4d7baf2e-dff8-4fcf-a7fc-a4a4ae86a15b)
 
