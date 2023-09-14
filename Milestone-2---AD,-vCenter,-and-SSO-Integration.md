@@ -53,4 +53,16 @@ powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
 ## Deliverable 3
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/d0caa255-71bf-44ed-90df-c936e61d2e0a)
 
+# Step 4: SSO Integration
+In the top left of vSphere, click the 3 lines. Click Administration, and go to Configuration. 
+
+In Configuration, Add a new Identity Source. Use Active Directory (Integrated Windows Auth), and select yourname.local for the domain. Set it as default. 
+
+Go to Users and Groups, Groups, and edit Administrators. Add a new member. Select yourname.local and search for Domain Admins. This will make any domain admin log in as an administrator. We can then log out, and then log in with our adm account and get full access to our vSphere without logging in as the "Administrator" user.
+
+
+## Deliverable 4
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/7bcaadd5-35ec-408e-8c1e-282baab2640e)
+
+
 
