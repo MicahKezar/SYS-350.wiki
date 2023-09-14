@@ -45,3 +45,7 @@ powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
 
 ## Deliverable 2
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/4d7baf2e-dff8-4fcf-a7fc-a4a4ae86a15b)
+
+# Step 3: VSphere installation 
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/f3a23e0e-6c25-4187-8dc9-81364e8c976d)
+
