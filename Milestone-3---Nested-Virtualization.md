@@ -33,6 +33,8 @@ Sign in to the clusters, and run through the setup. This leads us directly into 
 Choose whether or not you want to configure DHCP on AD or PfSense. I'm going to do PfSense. 
 
 First things first, I have to log into the PfSense management. Once inside, go to Server -> DHCP Server -> LAN. Set your range to whatever you want. Configure your DNS servers, and configure your domain name. Save it, and DHCP is now working.
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/938ded6e-2fb6-4dfe-94c6-3c68f5612713)
+
 
 
 
