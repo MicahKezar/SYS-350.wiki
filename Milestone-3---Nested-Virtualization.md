@@ -15,6 +15,7 @@ Now we get to set up Auto-Start. Log in to the ESXi host. For your VM's, go to A
 
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/92784b02-5829-4907-9f00-e1d0ae26aea4)
 
+## Step 3 - Three ESXi Virtual Appliances
 
 
 
