@@ -30,8 +30,9 @@ Sign in to the clusters, and run through the setup. This leads us directly into 
 
 # Part 2 - Templates (Convert VM to Template - then Clone)
 ## Step 1 - Configure DHCP on your 350-Internal Network
-Choose whether or not you want to configure DHCP on AD or PfSense. 
+Choose whether or not you want to configure DHCP on AD or PfSense. I'm going to do PfSense. 
 
+First things first, I have to log into the PfSense management. Once inside, go to Server -> DHCP Server -> LAN. Set your range to whatever you want. Configure your DNS servers, and configure your domain name. Save it, and DHCP is now working.
 
 
 
