@@ -16,6 +16,20 @@ Now we get to set up Auto-Start. Log in to the ESXi host. For your VM's, go to A
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/92784b02-5829-4907-9f00-e1d0ae26aea4)
 
 ## Step 3 - Three ESXi Virtual Appliances
+Download the OVA templates from the lab, and configure the templates in vSphere 3 times. This will be nested1, nested2, and nested3.
+
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/868fc3a7-62c5-4ff1-8ae6-45491d84d29e)
+
+We're not done here though. Power them on, and now we need to add them as hosts to the SEC-350 cluster. To do this, right click the cluster, and add hosts.
+
+Sign in to the clusters, and run through the setup. This leads us directly into the second deliverable.
+
+### Deliverable 2
+
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/7cf589da-f67a-40b7-aa14-48306224ade1)
+
+
+
 
 
 
