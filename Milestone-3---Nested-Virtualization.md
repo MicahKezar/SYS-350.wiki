@@ -35,6 +35,21 @@ Choose whether or not you want to configure DHCP on AD or PfSense. I'm going to 
 First things first, I have to log into the PfSense management. Once inside, go to Server -> DHCP Server -> LAN. Set your range to whatever you want. Configure your DNS servers, and configure your domain name. Save it, and DHCP is now working.
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/938ded6e-2fb6-4dfe-94c6-3c68f5612713)
 
+## Step 2 - Create an Ubuntu VM
+
+Go to the ESXi Client. Go to Datastore2, ISO's, and upload your Ubuntu ISO you downloaded. Configure the Virtual Machine. Make sure it's Thin Provisioned. Take a snapshot calling it base. 
+
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/183d9c7f-9625-4e62-8f2b-4ba9cee5c718)
+
+Start the VM and install Ubuntu. This will take quite some time!
+
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/5f8652b8-acdc-4954-9e3a-6831d28d9699)
+
+
+## Step 3 - Conversion of VM to Template
+
+
+
 
 
 
