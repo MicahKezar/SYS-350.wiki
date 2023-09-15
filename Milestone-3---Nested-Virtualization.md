@@ -28,6 +28,10 @@ Sign in to the clusters, and run through the setup. This leads us directly into 
 
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/7cf589da-f67a-40b7-aa14-48306224ade1)
 
+# Part 2 - Templates (Convert VM to Template - then Clone)
+## Step 1 - Configure DHCP on your 350-Internal Network
+Choose whether or not you want to configure DHCP on AD or PfSense. 
+
 
 
 
