@@ -60,6 +60,9 @@ Such commands included:
 `service-control --status sps`
 `service-control --stop sps`
 
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/0b508563-bbe4-4c7e-863d-a7bdab784fce)
+
+
 When viewing the logs, it just says the service is stopped or is in a starting state. It does not provide any information on why the service doesn't work. 
 
 ## Troubleshooting
