@@ -73,9 +73,12 @@ As I was doing this though, I encountered another error in the 2nd vCenter Creat
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/d1bbd37a-a3ef-4e47-aa33-f5bbeb9e6ca2)
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/fdc13d35-c52d-4694-866c-60c6bcbe19b4)
 
+After many hours of troubleshooting and having to redeploy my vCenter for a THIRD time, it finally works.
 
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/c8391c47-b4c3-4392-ba49-14cc90421c38)
 
-
+The biggest piece of evidence that shows my problem is resolved is right here:
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/75fad1a4-d96a-4c29-aa90-5a388dc677a0)
 
 
 
