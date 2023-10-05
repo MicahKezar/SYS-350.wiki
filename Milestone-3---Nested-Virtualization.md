@@ -50,6 +50,29 @@ Start the VM and install Ubuntu. This will take quite some time!
 
 
 
+# Issues
+There have been a lot of issues with this lab. Primarily relating to the Nested Datastores. We had a power outage briefly in 310, which caused my VMware Profile-Driven Storage Service to not work properly, thus rendering my Nested Datastores and creation of new VM's useless. 
+
+To combat this issue, we messed around tremendously within the vCenter and ESXi CLI's trying to figure out how to get the Profile-Driven Storage Service to not get stuck in a Boot Loop. 
+
+Such commands included:
+`service-control --start sps`
+`service-control --status sps`
+`service-control --stop sps`
+
+When viewing the logs, it just says the service is stopped or is in a starting state. It does not provide any information on why the service doesn't work. 
+
+## Troubleshooting
+
+A solution we came up with was to install a new instance of vCenter, and move my VM's over from the original vCenter.
+As I was doing this though, I encountered another error in the 2nd vCenter Creation.
+
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/d1bbd37a-a3ef-4e47-aa33-f5bbeb9e6ca2)
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/fdc13d35-c52d-4694-866c-60c6bcbe19b4)
+
+
+
+
 
 
 
