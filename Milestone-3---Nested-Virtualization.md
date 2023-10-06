@@ -57,6 +57,10 @@ After hours of troubleshooting, I am finally able to convert a VM to a Template,
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/c608cfda-e1f5-442c-8490-d1c587093bb1)
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/ee7b2193-9694-49bd-992f-cb306fbfeee7)
 
+## Deliverable 4:
+
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/55add20d-809c-4e15-a85e-ce8ebc445bb4)
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/6d38971b-5d55-4fab-953d-2a804c5fb263)
 
 # Issues
 There have been a lot of issues with this lab. Primarily relating to the Nested Datastores. We had a power outage briefly in 310, which caused my VMware Profile-Driven Storage Service to not work properly, thus rendering my Nested Datastores and creation of new VM's useless. 
