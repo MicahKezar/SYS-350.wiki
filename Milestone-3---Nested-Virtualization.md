@@ -48,6 +48,14 @@ Start the VM and install Ubuntu. This will take quite some time!
 
 ## Step 3 - Conversion of VM to Template
 
+This step is where everything went wrong. This will be described more below.
+
+After hours of troubleshooting, I am finally able to convert a VM to a Template, and create a VM from a Template. 
+
+### Deliverable 3:
+
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/c608cfda-e1f5-442c-8490-d1c587093bb1)
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/ee7b2193-9694-49bd-992f-cb306fbfeee7)
 
 
 # Issues
