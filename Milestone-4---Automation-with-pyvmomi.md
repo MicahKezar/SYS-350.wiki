@@ -25,3 +25,14 @@ sudo add-apt-repository ppa:git-core/ppa
 sudo apt update
 sudo apt install git
 ```
+Once Git is installed, we'll need to configure our global username and email for our GitHub account.
+```
+git config --global user.name "USERNAME"
+git config --global user.email "email@email.com"
+```
+
+Now we should be able to pull our Repository from GitHub to VSCode.
+
+### Deliverable 1:
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/1a35a4d7-ef9f-4cbf-8cce-36a72647644a)
+
