@@ -2,3 +2,4 @@
 * [[ Milestone 1 ]]
 * [[ Milestone 2 - AD, vCenter, and SSO Integration ]]
 * [[ Milestone 3 - Nested Virtualization ]]
+* [[ Milestone 4 - Automation with pyvmomi ]]
