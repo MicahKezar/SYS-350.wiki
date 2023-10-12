@@ -37,4 +37,8 @@ Now we should be able to pull our Repository from GitHub to VSCode.
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/1a35a4d7-ef9f-4cbf-8cce-36a72647644a)
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/bbe00423-f41a-40e4-92d4-f3e7304c2437)
 
+Now inside VSCode, we can open the terminal and start messing with python code. Here is the simple print that we were instructed to create in the video:
+### Deliverable 2:
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/7a382699-c3f8-49f6-b132-5d2aaccdb25d)
+
 
