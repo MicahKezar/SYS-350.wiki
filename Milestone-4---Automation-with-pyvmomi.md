@@ -186,7 +186,8 @@ My code was running fine, but I was getting deprecation warnings on the connecti
 
 10/10, would recommend. 
 
-
+## Reflection
+In conclusion, this wasn't a hard assignment, just very tedious. I know almost nothing about the pyvmomi framework, so there was definitely a huge learning curve. Once I found the necessary information about how pyvmomi works, I was able to get a pretty robust running code. I'm just happy it works!
 
 
 
