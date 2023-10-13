@@ -147,7 +147,44 @@ This was the meat and potatoes of this assignment. The initial vm_list setup was
 
 The print_vm_info function was created to make the code look better. It has all of the parameters that need to be printed for the deliverable that can then be ran against the vmSearch function. 
 
+### Main Menu and Exit
+This isn't really important at all, but I thought it would be bold to include anyways. It's just a very basic Main Menu setup using a while loop and if statements.
+```
+def main_menu():
+   while True:
+       print("\n Main Menu:")
+       print("1. Connect to vCenter")
+       print("2. Connection info")
+       print("3. Session info")
+       print("4. Search for VM")
+       print("5. Exit")
 
+
+       selection = input("\nSelect an Option ")
+
+
+       if selection == '1':
+           print("\n")
+           vmConnect()
+       elif selection == '2':
+           print("\n")
+           connectionInfo()
+       elif selection == '3':
+           print("\n")
+           sessionInfo()
+       elif selection == '4':
+           print("\n")
+           vmSearch()
+       elif selection == '5':
+           print(colored('Goodbye!', 'green'))
+           exit()
+```
+
+### Mute Deprecation
+My code was running fine, but I was getting deprecation warnings on the connection. It wasn't a "problem", but it was visually unappealing. Luckily, David gave me this quick fix.
+`warnings.filterwarnings("ignore", category=DeprecationWarning)`
+
+10/10, would recommend. 
 
 
 
