@@ -17,3 +17,10 @@ Now we can add a file to our new shared datastore.
 
 ## Deliverable 2:
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/248acc95-ade4-4a4d-96db-81cda03f5ac5)
+
+# Task 2: Another NFS Datastore for VMs
+Create another Datastore called SuperX-NFS-VMs. Now we can create our Rocky VM from Template to the new VM Datastore.
+
+### Deliverable 3 & 3.5
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/0ec740e6-485e-4598-90f7-ea2d7f95bcbf)
+
