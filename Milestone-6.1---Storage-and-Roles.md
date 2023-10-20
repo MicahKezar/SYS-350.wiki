@@ -27,4 +27,7 @@ Create another Datastore called SuperX-NFS-VMs. Now we can create our Rocky VM f
 # Part 2: Roles
 Create an rbac folder with folders for three users (alice, bob, and charlie.) Then create a shared-vms folder. 
 
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/0d9cc571-aa83-426e-acf2-f96504d00b98)
+
+Now we need to create 3 AD-Users for alice, bob, and charlie.
 
