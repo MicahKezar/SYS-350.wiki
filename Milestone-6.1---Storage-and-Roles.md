@@ -45,3 +45,7 @@ You can now create and assign permissions in vCenter using the AD Group names.
 ### Deliverable 5:
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/47bc535a-64cf-403b-9f66-a5d6474dcc72)
 
+Ok, we've decided that the Virtual Machine console user role has far too much power.  Figure out how to clone the role, name it something like "Virtual Machine console no power user".  Edit this cloned role such that those assigned that role will not be able to perform power operations.  Change the permissions for share-vms so that the restricted user group gets your new limited role.  Provide a screenshot of Charlie's VM with the PowerOn, Off actions disabled.
+
+### Deliverable 6:
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/3ce2d60d-8594-42b2-9df2-3f6c26f13614)
