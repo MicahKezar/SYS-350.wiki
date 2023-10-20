@@ -30,4 +30,8 @@ Create an rbac folder with folders for three users (alice, bob, and charlie.) Th
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/0d9cc571-aa83-426e-acf2-f96504d00b98)
 
 Now we need to create 3 AD-Users for alice, bob, and charlie.
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/02178bbe-cc36-4163-806b-f300de8428d0)
+
+Now that that's done, we can create 2 AD Groups (sys350-power-user, sys350-restricted-user)
+
 
