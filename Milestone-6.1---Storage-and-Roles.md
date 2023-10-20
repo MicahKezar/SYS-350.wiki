@@ -7,4 +7,5 @@ Go to vSphere > Inventory, and select your SYS-350 host. Go to storage and add D
 - Folder: /var/nfs/share
 - No Kerberos
 - Name the datastore (SuperX-NFS-Shared)
+
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/d47e950a-69d6-40ad-a1d8-9d4cbca11ded)
