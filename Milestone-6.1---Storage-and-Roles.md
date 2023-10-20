@@ -35,4 +35,6 @@ Now we need to create 3 AD-Users for alice, bob, and charlie.
 
 Now that that's done, we can create 2 AD Groups (sys350-power-user, sys350-restricted-user)
 
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/a4a26f2a-725b-413f-a115-40dead836124)
+
 
