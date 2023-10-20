@@ -37,4 +37,11 @@ Now that that's done, we can create 2 AD Groups (sys350-power-user, sys350-restr
 
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/a4a26f2a-725b-413f-a115-40dead836124)
 
+You can now create and assign permissions in vCenter using the AD Group names. 
+
+### Deliverable 4:
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/ab581c99-5282-4910-804a-750fa7c88dc7)
+
+### Deliverable 5:
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/47bc535a-64cf-403b-9f66-a5d6474dcc72)
 
