@@ -56,3 +56,5 @@ Once you're SSH'ed in, you can start running commands.
 ### Deliverable 2
 ![image](https://github.com/MicahKezar/SYS-350/assets/71364527/57f57973-6f60-462d-a2b2-fe19dee4073f)
 
+# Reflection
+Overall, this assignment was very straightforward. We ran into zero issues (which we are very thankful for.) The only "trouble" we had was our Xubuntu stuck on loading. Little did we know, our window wasn't fullscreened, and the "Press Enter to Continue" was hiding. Besides that though, the rest of the lab was smooth sailing. 
