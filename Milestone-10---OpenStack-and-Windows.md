@@ -18,6 +18,30 @@ sudo usermod -aG libvirt super
 
 ## Image Creation
 
-We need to download the following [VirtIO Drivers](https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso) for our Ubuntu server:
+We need to download the following [VirtIO Drivers](https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso) for our Ubuntu server. Once that's done, we need to download the Windows Server ISO from our class file server. 
+
+### Build a new Windows Base Image
+* 2 CPUs
+* 4096MB of RAM
+* Use the Raw Format
+* Your disk should be 20-25 GiB.  If you get this wrong, you will be repeating this step.
+* Make sure to change SATA Disk Bus to VirtIO
+* The documentation has you add a second disk, this is optional
+* Include a SATA CDROM device that points to your Server 2019 GUI ISO
+* Add another SATA CDROM device that points to virtio-win.iso from the reference
+* note, you can copy isos to /var/lib/libvirt/images and the virtual machine manager will have access to them.
+* Make sure your NICs model is set to virtio
+* Boot the system (remember it has two drives) to the installer iso.  You will need the virtio cdrom to install network and storage drivers
+* using sconfig
+* set time to est
+* update the os fully (optional, as it takes forever)
+* set updates to manual
+* Follow the instructions on firewall rules and powershell execution policy
+* install the virtio-win drivers (64 bit)
+* install the virtio guest tools
+* Install Chrome (this is to get around the unusable internet explorer)
+* Install CloudBase Init (https://cloudbase.it/downloads/CloudbaseInitSetup_Stable_x64.msi)
+
+
 
 
