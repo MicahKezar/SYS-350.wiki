@@ -5,3 +5,10 @@
 </div></b><!--EndFragment-->
 </body>
 </html>
+
+## Parent Disk
+Create an ubuntu22.04-base virtual machine and prepare it for cloning.  
+
+* VM Generation: 1
+* Network: HyperV-WAN
+* At least 2GiB ram
