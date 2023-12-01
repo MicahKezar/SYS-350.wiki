@@ -50,4 +50,7 @@ To do this, first we need to copy over the Windows Server .qcow2 file.
 
 This will take a while, so grab a coffee while you wait.
 
+Now we can create the image from the qcow2 file using the OpenStack GUI.
+
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/f772e2dc-0224-4e12-8da0-875c06723c2b)
 
