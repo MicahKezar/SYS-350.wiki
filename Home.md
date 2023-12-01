@@ -6,3 +6,4 @@
 * [[ Milestone 6.1 - Storage and Roles ]]
 * [[ Milestone 8 - OpenStack ]]
 * [[ Milestone 10 - OpenStack and Windows ]]
+* [[ Milestone 12 - Linked Clones ]]
