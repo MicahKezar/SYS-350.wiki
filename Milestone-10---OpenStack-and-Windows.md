@@ -42,6 +42,12 @@ We need to download the following [VirtIO Drivers](https://fedorapeople.org/grou
 * Install Chrome (this is to get around the unusable internet explorer)
 * Install CloudBase Init (https://cloudbase.it/downloads/CloudbaseInitSetup_Stable_x64.msi)
 
+### Import the Windows Server from KVM to OpenStack
 
+To do this, first we need to copy over the Windows Server .qcow2 file.
+
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/4fa6a454-debe-49a2-b154-a417b1ed1232)
+
+This will take a while, so grab a coffee while you wait.
 
 
