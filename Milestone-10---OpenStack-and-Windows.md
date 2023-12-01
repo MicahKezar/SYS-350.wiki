@@ -56,4 +56,4 @@ Now we can create the image from the qcow2 file using the OpenStack GUI.
 
 Because of how "Stable" OpenStack is, we unfortunately have to do this from the command line. In a perfect world, the screenshot above would be perfectly fine to use when creating new images.
 
-![image](https://github.com/MicahKezar/SYS-350/assets/71364527/985f3a39-345e-4c2c-ba93-f53c676a5df9)
+![image](https://github.com/MicahKezar/SYS-350/assets/71364527/5dfd355a-fed8-4cd5-9e00-22bf2369d154)
